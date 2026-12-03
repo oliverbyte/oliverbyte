@@ -8,7 +8,7 @@ Cheers,
 Oliver
 
 # Projects
-## Showlaser 
+## 🎆 Showlaser 
 ### 🧰 Showlaser Tools
 - **BeamCommander3** — A modern approach to a live lasershow control software - with web UI and multi laser DAC support. [Info](https://oliverbyte.github.io/beamcommander3/) | [Code](https://github.com/oliverbyte/beamcommander3)
 - **osc2laser** — Live + timeline lasershow control via OSC. [Code](https://github.com/oliverbyte/osc2laser)
