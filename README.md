@@ -26,6 +26,9 @@ Oliver
 - **LightGroove** — DMX controller with a simple web UI. [Info](https://oliverbyte.github.io/lightgroove) · [Code](https://github.com/oliverbyte/lightgroove)
 - **CueLab FREE** — Play a pre-programmed list of MIDI notes for shows. [Code](https://github.com/oliverbyte/cuelab-free)
 
+## 🎸 Band & jam
+- **Bandmate** — Sing-along / jam tool: pick a song from Ultimate Guitar and every musician's phone scrolls lyrics + chords in tempo, with count-in and click, in sync across devices. [Launch](https://oliverbyte.github.io/bandmate/admin.html) · [Code](https://github.com/oliverbyte/bandmate)
+
 ## 🎧 Music production
 ### 🎻 Arrangements for symphonic orchestra, choir and rock band 
 - **Don't stop believing** (Journey) - [Sinfonic Rock Night Nordhorn 2011](https://sinfonicrocknight.de/archiv/2011/) · [Audio](https://youtu.be/MNAPFlV8MbI)
