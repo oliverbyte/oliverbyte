@@ -44,6 +44,7 @@ Oliver
 
 ## 🎮 Games
 - **Pocket Rail** — Business-card-sized LED model railway with little shunting games (macOS + PWA). A fan tribute to [Light Rail](https://www.kickstarter.com/projects/funnameproducts/light-rail-a-business-card-sized-model-train-layout/) by Fun Name Products. [Launch](https://oliverbyte.github.io/pocket-rail/) · [Code](https://github.com/oliverbyte/pocket-rail)
+- **Beamer Adventure** — A cute stickman that lives in your living room: projected by a beamer onto your real furniture, played with an Xbox controller. Walk, climb, ride a hot air balloon or fly a biplane. [Info](https://oliverbyte.github.io/beamer-adventure/) · [Play demo](https://oliverbyte.github.io/beamer-adventure/play/) · [Code](https://github.com/oliverbyte/beamer-adventure)
 
 ## 👷🏼‍♂️ 3D printing models
 - **MakerWorld** - Collection of my 3D models published at MakerWorld (BambuLab). [Info](https://makerworld.com/de/@oliver_byte/upload)
