@@ -24,7 +24,7 @@ Oliver
 
 ## 🎤 Showcontrol
 - **LightGroove** — DMX controller with a simple web UI. [Info](https://oliverbyte.github.io/lightgroove) · [Code](https://github.com/oliverbyte/lightgroove)
-- **FaderNet** — Simple Art-Net fader desk: one fader per DMX channel, selectable universe and network interface (macOS + Windows). [Info](https://oliverbyte.github.io/artnet-mixer/) · [Code](https://github.com/oliverbyte/artnet-mixer)
+- **ArtNet Mixer** — Simple Art-Net fader desk: one fader per DMX channel, selectable universe and network interface (macOS + Windows). [Info](https://oliverbyte.github.io/artnet-mixer/) · [Code](https://github.com/oliverbyte/artnet-mixer)
 - **CueLab FREE** — Play a pre-programmed list of MIDI notes for shows. [Code](https://github.com/oliverbyte/cuelab-free)
 
 ## 🎸 Band & jam
