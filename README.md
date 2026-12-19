@@ -40,7 +40,7 @@ Oliver
 
 ## ⛑️ Health
 - **Appnehmen** — Minimal local-first weight loss tracker + craving helper. [Info](https://oliverbyte.github.io/appnehmen/info/) · [Code](https://github.com/oliverbyte/appnehmen)
-- **NeuroWire** - Minimal app for learning new habits. [Launch](https://oliverbyte.github.io/neurowire/) · [Code](https://github.com/oliverbyte/appnehmen)
+- **NeuroWire** - Minimal app for learning new habits. [Launch](https://oliverbyte.github.io/neurowire/) · [Code](https://github.com/oliverbyte/neurowire)
 
 ## 🎮 Games
 - **Pocket Rail** — Business-card-sized LED model railway with little shunting games (macOS + PWA). A fan tribute to [Light Rail](https://www.kickstarter.com/projects/funnameproducts/light-rail-a-business-card-sized-model-train-layout/) by Fun Name Products. [Launch](https://oliverbyte.github.io/pocket-rail/) · [Code](https://github.com/oliverbyte/pocket-rail)
