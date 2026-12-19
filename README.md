@@ -28,7 +28,7 @@ Oliver
 - **CueLab FREE** — Play a pre-programmed list of MIDI notes for shows. [Code](https://github.com/oliverbyte/cuelab-free)
 
 ## 🎸 Band & jam
-- **Bandmate** — Sing-along / jam tool: pick a song from Ultimate Guitar and every musician's phone scrolls lyrics + chords in tempo, with count-in and click, in sync across devices. [Launch](https://oliverbyte.github.io/bandmate/admin.html) · [Code](https://github.com/oliverbyte/bandmate)
+- **Bandmate** — Sing-along / jam tool: pick a song from Ultimate Guitar and every musician's phone scrolls lyrics + chords in tempo, with count-in and click, in sync across devices. [Info](https://oliverbyte.github.io/bandmate/) · [Launch](https://oliverbyte.github.io/bandmate/app/admin.html) · [Code](https://github.com/oliverbyte/bandmate)
 
 ## 🎧 Music production
 ### 🎻 Arrangements for symphonic orchestra, choir and rock band 
