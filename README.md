@@ -30,6 +30,9 @@ Oliver
 ## 🎸 Band & jam
 - **Bandmate** — Sing-along / jam tool: pick a song from Ultimate Guitar and every musician's phone scrolls lyrics + chords in tempo, with count-in and click, in sync across devices. [Info](https://oliverbyte.github.io/bandmate/) · [Launch](https://oliverbyte.github.io/bandmate/app/admin.html) · [Code](https://github.com/oliverbyte/bandmate)
 
+## 🪩 Party
+- **AI Party Player** — Party jukebox for Apple Music: guests scan a QR code, wish for songs and vote, and an Auto-DJ plans genre blocks by rules you can edit. Runs on your own laptop. [Info](https://oliverbyte.github.io/ai-party-player/) · [Code](https://github.com/oliverbyte/ai-party-player)
+
 ## 🎧 Music production
 ### 🎻 Arrangements for symphonic orchestra, choir and rock band 
 - **Don't stop believing** (Journey) - [Sinfonic Rock Night Nordhorn 2011](https://sinfonicrocknight.de/archiv/2011/) · [Audio](https://youtu.be/MNAPFlV8MbI)
